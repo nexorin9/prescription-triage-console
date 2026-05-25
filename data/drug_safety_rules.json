@@ -1,0 +1,378 @@
+{
+  "rule_version": "1.0.0",
+  "updated_at": "2026-05-25",
+  "description": "药品安全规则库 - 禁忌联用、剂量上限、肝肾功能禁忌",
+  "contraindicated_drug_pairs": [
+    {
+      "rule_id": "CAP001",
+      "drug_codes": ["WARFARIN", "ASPIRIN"],
+      "description": "华法林与阿司匹林联用增加出血风险",
+      "severity": "HIGH",
+      "condition": "两药同时存在于处方中即为禁忌",
+      "clinical_evidence": "多项临床研究证实联用出血风险增加3-5倍"
+    },
+    {
+      "rule_id": "CAP002",
+      "drug_codes": ["ACEI", "ARB"],
+      "description": "ACEI与ARB联用可能增加低血压和肾功能损害风险",
+      "severity": "HIGH",
+      "condition": "两药同时存在于处方中即为禁忌",
+      "clinical_evidence": "ONTARGET研究显示联用增加心血管事件"
+    },
+    {
+      "rule_id": "CAP003",
+      "drug_codes": ["METHOTREXATE", "NSAID"],
+      "description": "甲氨蝶呤与非甾体抗炎药联用增加甲氨蝶呤毒性",
+      "severity": "HIGH",
+      "condition": "两药同时存在于处方中即为禁忌",
+      "clinical_evidence": "NSAID抑制甲氨蝶呤肾脏排泄"
+    },
+    {
+      "rule_id": "CAP004",
+      "drug_codes": ["DIGOXIN", "AMIODARONE"],
+      "description": "地高辛与胺碘酮联用增加地高辛毒性",
+      "severity": "HIGH",
+      "condition": "两药同时存在于处方中即为禁忌",
+      "clinical_evidence": "胺碘酮抑制P-gp增加地高辛血药浓度"
+    },
+    {
+      "rule_id": "CAP005",
+      "drug_codes": ["SILDENAFIL", "NITRATES"],
+      "description": "西地那非与硝酸酯类联用引起严重低血压",
+      "severity": "HIGH",
+      "condition": "两药同时存在于处方中即为禁忌",
+      "clinical_evidence": "NO-cGMP通路协同作用导致血压剧降"
+    },
+    {
+      "rule_id": "CAP006",
+      "drug_codes": ["CLOPIDOGREL", "OMEPRAZOLE"],
+      "description": "氯吡格雷与奥美拉唑联用降低抗血小板效果",
+      "severity": "MEDIUM",
+      "condition": "两药同时存在于处方中即为禁忌",
+      "clinical_evidence": "奥美拉唑抑制CYP2C19影响氯吡格雷活化"
+    },
+    {
+      "rule_id": "CAP007",
+      "drug_codes": ["FLUOROQUINOLONE", "METAL_CATIONS"],
+      "description": "氟喹诺酮类与金属阳离子联用降低吸收",
+      "severity": "MEDIUM",
+      "condition": "含钙/镁/铝/铁的制剂与氟喹诺酮同服",
+      "clinical_evidence": "金属阳离子与氟喹诺酮形成螯合物"
+    },
+    {
+      "rule_id": "CAP008",
+      "drug_codes": ["STATIN", "FIBRATE"],
+      "description": "他汀类与贝特类联用增加肌病风险",
+      "severity": "HIGH",
+      "condition": "两药同时存在于处方中即为禁忌",
+      "clinical_evidence": "吉非罗齐与他汀联用肌病风险增加10倍"
+    },
+    {
+      "rule_id": "CAP009",
+      "drug_codes": ["Lithium", "NSAID"],
+      "description": "锂剂与非甾体抗炎药联用增加锂中毒风险",
+      "severity": "HIGH",
+      "condition": "两药同时存在于处方中即为禁忌",
+      "clinical_evidence": "NSAID减少锂剂肾脏排泄"
+    },
+    {
+      "rule_id": "CAP010",
+      "drug_codes": ["WARFARIN", "MACROLIDE"],
+      "description": "华法林与大环内酯类抗生素联用增加出血风险",
+      "severity": "HIGH",
+      "condition": "两药同时存在于处方中即为禁忌",
+      "clinical_evidence": "大环内酯抑制CYP3A4增加华法林效果"
+    },
+    {
+      "rule_id": "CAP011",
+      "drug_codes": ["METHOTREXATE", "LEFLUNOMIDE"],
+      "description": "甲氨蝶呤与来氟米特联用增加肝毒性",
+      "severity": "HIGH",
+      "condition": "两药同时存在于处方中即为禁忌",
+      "clinical_evidence": "两药均有肝毒性，联用叠加"
+    },
+    {
+      "rule_id": "CAP012",
+      "drug_codes": ["AMIODARONE", "QT_PROLONGING"],
+      "description": "胺碘酮与其它QT间期延长药物联用",
+      "severity": "HIGH",
+      "condition": "两药同时存在于处方中即为禁忌",
+      "clinical_evidence": "ADDITIVE QT PROLONGATION"
+    }
+  ],
+  "dose_limits": {
+    "WARFARIN": {
+      "max_single_dose_mg": 10,
+      "max_daily_dose_mg": 10,
+      "unit": "mg",
+      "route": "oral",
+      "monitoring": "INR须定期监测，维持2.0-3.0"
+    },
+    "ASPIRIN": {
+      "max_single_dose_mg": 500,
+      "max_daily_dose_mg": 3000,
+      "unit": "mg",
+      "route": "oral",
+      "monitoring": "注意胃肠道出血"
+    },
+    "METHOTREXATE": {
+      "max_single_dose_mg": 25,
+      "max_weekly_dose_mg": 25,
+      "unit": "mg",
+      "route": "oral",
+      "monitoring": "用于肿瘤时限制更严格"
+    },
+    "DIGOXIN": {
+      "max_single_dose_mg": 0.5,
+      "max_daily_dose_mg": 1,
+      "unit": "mg",
+      "route": "oral",
+      "monitoring": "血药浓度监测0.8-2.0ng/mL"
+    },
+    "AMIODARONE": {
+      "max_single_dose_mg": 200,
+      "max_daily_dose_mg": 600,
+      "unit": "mg",
+      "route": "oral",
+      "monitoring": "负荷剂量后减量"
+    },
+    "METFORMIN": {
+      "max_single_dose_mg": 850,
+      "max_daily_dose_mg": 2550,
+      "unit": "mg",
+      "route": "oral",
+      "monitoring": "eGFR<30停用"
+    },
+    "LITHIUM": {
+      "max_single_dose_mg": 600,
+      "max_daily_dose_mg": 1200,
+      "unit": "mg",
+      "route": "oral",
+      "monitoring": "血药浓度0.6-1.2mmol/L"
+    },
+    "SIMVASTATIN": {
+      "max_single_dose_mg": 80,
+      "max_daily_dose_mg": 80,
+      "unit": "mg",
+      "route": "oral",
+      "monitoring": "高剂量增加肌病风险"
+    },
+    "ATORVASTATIN": {
+      "max_single_dose_mg": 80,
+      "max_daily_dose_mg": 80,
+      "unit": "mg",
+      "route": "oral",
+      "monitoring": "注意肝功能和肌酸激酶"
+    },
+    "CIPROFLOXACIN": {
+      "max_single_dose_mg": 750,
+      "max_daily_dose_mg": 1500,
+      "unit": "mg",
+      "route": "oral",
+      "monitoring": "注意肌腱断裂风险"
+    },
+    "LEVOFLOXACIN": {
+      "max_single_dose_mg": 750,
+      "max_daily_dose_mg": 1500,
+      "unit": "mg",
+      "route": "oral",
+      "monitoring": "注意肌腱断裂风险"
+    },
+    "AZITHROMYCIN": {
+      "max_single_dose_mg": 500,
+      "max_daily_dose_mg": 1500,
+      "unit": "mg",
+      "route": "oral",
+      "monitoring": "注意QT间期延长"
+    },
+    "CLARITHROMYCIN": {
+      "max_single_dose_mg": 500,
+      "max_daily_dose_mg": 1000,
+      "unit": "mg",
+      "route": "oral",
+      "monitoring": "注意肝功能和QT间期"
+    },
+    "Naproxen": {
+      "max_single_dose_mg": 500,
+      "max_daily_dose_mg": 1250,
+      "unit": "mg",
+      "route": "oral",
+      "monitoring": "注意胃肠道和心血管事件"
+    },
+    "DICLOFENAC": {
+      "max_single_dose_mg": 75,
+      "max_daily_dose_mg": 150,
+      "unit": "mg",
+      "route": "oral",
+      "monitoring": "注意肝功能和心血管事件"
+    }
+  },
+  "hepatic_contraindications": [
+    {
+      "rule_id": "HEP001",
+      "drug_codes": ["METHOTREXATE"],
+      "condition": "肝功能异常",
+      "threshold": {
+        "ALT": 3,
+        "AST": 3,
+        "description": "ALT或AST超过正常上限3倍禁用"
+      },
+      "severity": "HIGH",
+      "description": "甲氨蝶呤禁用于肝功能损害患者"
+    },
+    {
+      "rule_id": "HEP002",
+      "drug_codes": ["VALPROIC_ACID"],
+      "condition": "肝功能异常",
+      "threshold": {
+        "ALT": 3,
+        "description": "ALT超过正常上限3倍禁用"
+      },
+      "severity": "HIGH",
+      "description": "丙戊酸禁用于严重肝功能损害"
+    },
+    {
+      "rule_id": "HEP003",
+      "drug_codes": ["STATIN"],
+      "condition": "活动性肝病",
+      "threshold": {
+        "description": "活动性肝病或不明原因转氨酶持续升高"
+      },
+      "severity": "HIGH",
+      "description": "他汀类禁用于活动性肝病患者"
+    },
+    {
+      "rule_id": "HEP004",
+      "drug_codes": ["ISONIAZID"],
+      "condition": "肝功能异常",
+      "threshold": {
+        "ALT": 5,
+        "description": "ALT超过正常上限5倍或有症状时禁用"
+      },
+      "severity": "HIGH",
+      "description": "异烟肼禁用于急性肝病或严重肝功能异常"
+    },
+    {
+      "rule_id": "HEP005",
+      "drug_codes": ["RIFAMPICIN"],
+      "condition": "肝功能异常",
+      "threshold": {
+        "description": "严重肝病患者须谨慎使用"
+      },
+      "severity": "MEDIUM",
+      "description": "利福平肝功能异常时需调整剂量"
+    },
+    {
+      "rule_id": "HEP006",
+      "drug_codes": ["ACETAMINOPHEN"],
+      "condition": "肝功能异常",
+      "threshold": {
+        "description": "日剂量超过4g可引起肝毒性"
+      },
+      "severity": "HIGH",
+      "description": "对乙酰氨基酚日剂量不超过4g"
+    }
+  ],
+  "renal_contraindications": [
+    {
+      "rule_id": "REN001",
+      "drug_codes": ["METFORMIN"],
+      "condition": "肾功能损害",
+      "threshold": {
+        "eGFR": 30,
+        "description": "eGFR<30mL/min/1.73m2禁用"
+      },
+      "severity": "HIGH",
+      "description": "二甲双胍禁用于重度肾功能损害"
+    },
+    {
+      "rule_id": "REN002",
+      "drug_codes": ["CONTRAST_DYE"],
+      "condition": "肾功能损害",
+      "threshold": {
+        "eGFR": 30,
+        "description": "eGFR<30使用造影剂须评估"
+      },
+      "severity": "HIGH",
+      "description": "造影剂使用前须评估肾功能"
+    },
+    {
+      "rule_id": "REN003",
+      "drug_codes": ["AMIODARONE"],
+      "condition": "肾功能损害",
+      "threshold": {
+        "description": "肾功能异常时须调整剂量"
+      },
+      "severity": "MEDIUM",
+      "description": "胺碘酮在肾功能异常时使用须谨慎"
+    },
+    {
+      "rule_id": "REN004",
+      "drug_codes": ["LITHIUM"],
+      "condition": "肾功能损害",
+      "threshold": {
+        "eGFR": 50,
+        "description": "eGFR<50须调整剂量"
+      },
+      "severity": "HIGH",
+      "description": "锂剂在肾功能损害时须调整剂量，血药浓度监测"
+    },
+    {
+      "rule_id": "REN005",
+      "drug_codes": ["DIGOXIN"],
+      "condition": "肾功能损害",
+      "threshold": {
+        "eGFR": 30,
+        "description": "eGFR<30须调整剂量"
+      },
+      "severity": "MEDIUM",
+      "description": "地高辛在肾功能损害时须调整剂量"
+    },
+    {
+      "rule_id": "REN006",
+      "drug_codes": ["FLUOROQUINOLONE"],
+      "condition": "肾功能损害",
+      "threshold": {
+        "eGFR": 30,
+        "description": "eGFR<30须调整剂量"
+      },
+      "severity": "MEDIUM",
+      "description": "氟喹诺酮在肾功能损害时须调整剂量"
+    },
+    {
+      "rule_id": "REN007",
+      "drug_codes": ["PENICILLIN"],
+      "condition": "肾功能损害",
+      "threshold": {
+        "description": "大剂量青霉素在肾功能损害时须调整剂量"
+      },
+      "severity": "MEDIUM",
+      "description": "大剂量青霉素在肾功能异常时须监测"
+    },
+    {
+      "rule_id": "REN008",
+      "drug_codes": ["VANCOMYCIN"],
+      "condition": "肾功能损害",
+      "threshold": {
+        "description": "万古霉素须监测血药浓度和肾功能"
+      },
+      "severity": "HIGH",
+      "description": "万古霉素须监测血药浓度(10-15mg/L)"
+    },
+    {
+      "rule_id": "REN009",
+      "drug_codes": ["AMINOGLYCOSIDE"],
+      "condition": "肾功能损害",
+      "threshold": {
+        "description": "氨基糖苷类须监测血药浓度和肾功能"
+      },
+      "severity": "HIGH",
+      "description": "氨基糖苷类在肾功能异常时须调整剂量"
+    }
+  ],
+  "severity_weights": {
+    "HIGH": 40,
+    "MEDIUM": 20,
+    "LOW": 10
+  }
+}

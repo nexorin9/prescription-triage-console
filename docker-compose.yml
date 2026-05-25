@@ -1,0 +1,47 @@
+# Prescription Triage Console - docker-compose.yml
+version: '3.8'
+
+services:
+  python-bridge:
+    build:
+      context: .
+      dockerfile: Dockerfile
+      target: python-stage
+    ports:
+      - "5000:5000"
+    volumes:
+      - ./data:/app/data
+      - ./logs:/app/logs
+    environment:
+      - PYTHON_BRIDGE_URL=http://localhost:5000
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:5000/health"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+    networks:
+      - triage-network
+
+  node-api:
+    build:
+      context: .
+      dockerfile: Dockerfile
+      target: node-stage
+    ports:
+      - "3000:3000"
+    depends_on:
+      - python-bridge
+    environment:
+      - PYTHON_BRIDGE_URL=http://python-bridge:5000
+      - API_BASE_URL=http://localhost:3000
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:3000/health"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+    networks:
+      - triage-network
+
+networks:
+  triage-network:
+    driver: bridge

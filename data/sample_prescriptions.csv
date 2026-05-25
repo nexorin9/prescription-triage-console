@@ -1,0 +1,51 @@
+prescription_id,patient_id,drug_list,renal_function,create_time
+RX001,<EXAMPLE_PATIENT_1>,"[{""drug_code"":""METFORMIN"",""drug_name"":""二甲双胍"",""dose"":850,""unit"":""mg"",""route"":""oral""},{""drug_code"":""ASPIRIN"",""drug_name"":""阿司匹林"",""dose"":100,""unit"":""mg"",""route"":""oral""}]","{""eGFR"": 90, ""creatinine"": 85}",2026-05-25T08:30:00
+RX002,<EXAMPLE_PATIENT_2>,"[{""drug_code"":""WARFARIN"",""drug_name"":""华法林"",""dose"":5,""unit"":""mg"",""route"":""oral""},{""drug_code"":""ASPIRIN"",""drug_name"":""阿司匹林"",""dose"":100,""unit"":""mg"",""route"":""oral""}]","{""eGFR"": 75, ""creatinine"": 95}",2026-05-25T08:35:00
+RX003,<EXAMPLE_PATIENT_3>,"[{""drug_code"":""METHOTREXATE"",""drug_name"":""甲氨蝶呤"",""dose"":15,""unit"":""mg"",""route"":""oral""}]","{""ALT"": 120, ""AST"": 95}",2026-05-25T08:40:00
+RX004,<EXAMPLE_PATIENT_4>,"[{""drug_code"":""SIMVASTATIN"",""drug_name"":""辛伐他汀"",""dose"":40,""unit"":""mg"",""route"":""oral""},{""drug_code"":""FIBRATE"",""drug_name"":""非诺贝特"",""dose"":200,""unit"":""mg"",""route"":""oral""}]","{""eGFR"": 85}",2026-05-25T08:45:00
+RX005,<EXAMPLE_PATIENT_5>,"[{""drug_code"":""AMIODARONE"",""drug_name"":""胺碘酮"",""dose"":200,""unit"":""mg"",""route"":""oral""}]","{""eGFR"": 88}",2026-05-25T08:50:00
+RX006,<EXAMPLE_PATIENT_6>,"[{""drug_code"":""LITHIUM"",""drug_name"":""碳酸锂"",""dose"":300,""unit"":""mg"",""route"":""oral""},{""drug_code"":""NSAID"",""drug_name"":""布洛芬"",""dose"":400,""unit"":""mg"",""route"":""oral""}]","{""eGFR"": 55}",2026-05-25T08:55:00
+RX007,<EXAMPLE_PATIENT_7>,"[{""drug_code"":""METFORMIN"",""drug_name"":""二甲双胍"",""dose"":500,""unit"":""mg"",""route"":""oral""}]","{""eGFR"": 92}",2026-05-25T09:00:00
+RX008,<EXAMPLE_PATIENT_8>,"[{""drug_code"":""CIPROFLOXACIN"",""drug_name"":""环丙沙星"",""dose"":500,""unit"":""mg"",""route"":""oral""}]","{""eGFR"": 80}",2026-05-25T09:05:00
+RX009,<EXAMPLE_PATIENT_9>,"[{""drug_code"":""DIGOXIN"",""drug_name"":""地高辛"",""dose"":0.25,""unit"":""mg"",""route"":""oral""},{""drug_code"":""AMIODARONE"",""drug_name"":""胺碘酮"",""dose"":200,""unit"":""mg"",""route"":""oral""}]","{""eGFR"": 65}",2026-05-25T09:10:00
+RX010,<EXAMPLE_PATIENT_10>,"[{""drug_code"":""ATORVASTATIN"",""drug_name"":""阿托伐他汀"",""dose"":20,""unit"":""mg"",""route"":""oral""}]","{""eGFR"": 78}",2026-05-25T09:15:00
+RX011,<EXAMPLE_PATIENT_11>,"[{""drug_code"":""METHOTREXATE"",""drug_name"":""甲氨蝶呤"",""dose"":10,""unit"":""mg"",""route"":""oral""}]","{""ALT"": 45, ""AST"": 38}",2026-05-25T09:20:00
+RX012,<EXAMPLE_PATIENT_12>,"[{""drug_code"":""CLARITHROMYCIN"",""drug_name"":""克拉霉素"",""dose"":500,""unit"":""mg"",""route"":""oral""}]","{""eGFR"": 70}",2026-05-25T09:25:00
+RX013,<EXAMPLE_PATIENT_13>,"[{""drug_code"":""SILDENAFIL"",""drug_name"":""西地那非"",""dose"":50,""unit"":""mg"",""route"":""oral""},{""drug_code"":""NITRATES"",""drug_name"":""硝酸甘油"",""dose"":0.5,""unit"":""mg"",""route"":""oral""}]","{""eGFR"": 88}",2026-05-25T09:30:00
+RX014,<EXAMPLE_PATIENT_14>,"[{""drug_code"":""METFORMIN"",""drug_name"":""二甲双胍"",""dose"":850,""unit"":""mg"",""route"":""oral""}]","{""eGFR"": 25}",2026-05-25T09:35:00
+RX015,<EXAMPLE_PATIENT_15>,"[{""drug_code"":""AZITHROMYCIN"",""drug_name"":""阿奇霉素"",""dose"":500,""unit"":""mg"",""route"":""oral""}]","{""eGFR"": 82}",2026-05-25T09:40:00
+RX016,<EXAMPLE_PATIENT_16>,"[{""drug_code"":""DICLOFENAC"",""drug_name"":""双氯芬酸"",""dose"":75,""unit"":""mg"",""route"":""oral""}]","{""ALT"": 28}",2026-05-25T09:45:00
+RX017,<EXAMPLE_PATIENT_17>,"[{""drug_code"":""LEVOFLOXACIN"",""drug_name"":""左氧氟沙星"",""dose"":500,""unit"":""mg"",""route"":""oral""}]","{""eGFR"": 45}",2026-05-25T09:50:00
+RX018,<EXAMPLE_PATIENT_18>,"[{""drug_code"":""Naproxen"",""drug_name"":""萘普生"",""dose"":250,""unit"":""mg"",""route"":""oral""}]","{""eGFR"": 60}",2026-05-25T09:55:00
+RX019,<EXAMPLE_PATIENT_19>,"[{""drug_code"":""OMEPRAZOLE"",""drug_name"":""奥美拉唑"",""dose"":20,""unit"":""mg"",""route"":""oral""},{""drug_code"":""CLOPIDOGREL"",""drug_name"":""氯吡格雷"",""dose"":75,""unit"":""mg"",""route"":""oral""}]","{""eGFR"": 75}",2026-05-25T10:00:00
+RX020,<EXAMPLE_PATIENT_20>,"[{""drug_code"":""METFORMIN"",""drug_name"":""二甲双胍"",""dose"":500,""unit"":""mg"",""route"":""oral""}]","{""eGFR"": 95}",2026-05-25T10:05:00
+RX021,<EXAMPLE_PATIENT_21>,"[{""drug_code"":""RIFAMPICIN"",""drug_name"":""利福平"",""dose"":450,""unit"":""mg"",""route"":""oral""}]","{""ALT"": 55}",2026-05-25T10:10:00
+RX022,<EXAMPLE_PATIENT_22>,"[{""drug_code"":""ACETAMINOPHEN"",""drug_name"":""对乙酰氨基酚"",""dose"":1000,""unit"":""mg"",""route"":""oral""}]","{""ALT"": 22}",2026-05-25T10:15:00
+RX023,<EXAMPLE_PATIENT_23>,"[{""drug_code"":""VALPROIC_ACID"",""drug_name"":""丙戊酸"",""dose"":500,""unit"":""mg"",""route"":""oral""}]","{""ALT"": 85}",2026-05-25T10:20:00
+RX024,<EXAMPLE_PATIENT_24>,"[{""drug_code"":""STATIN"",""drug_name"":""他汀类"",""dose"":20,""unit"":""mg"",""route"":""oral""}]","{""ALT"": 35}",2026-05-25T10:25:00
+RX025,<EXAMPLE_PATIENT_25>,"[{""drug_code"":""ISONIAZID"",""drug_name"":""异烟肼"",""dose"":300,""unit"":""mg"",""route"":""oral""}]","{""ALT"": 95}",2026-05-25T10:30:00
+RX026,<EXAMPLE_PATIENT_26>,"[{""drug_code"":""METHOTREXATE"",""drug_name"":""甲氨蝶呤"",""dose"":25,""unit"":""mg"",""route"":""oral""},{""drug_code"":""LEFLUNOMIDE"",""drug_name"":""来氟米特"",""dose"":20,""unit"":""mg"",""route"":""oral""}]","{""eGFR"": 90}",2026-05-25T10:35:00
+RX027,<EXAMPLE_PATIENT_27>,"[{""drug_code"":""WARFARIN"",""drug_name"":""华法林"",""dose"":5,""unit"":""mg"",""route"":""oral""},{""drug_code"":""MACROLIDE"",""drug_name"":""阿奇霉素"",""dose"":500,""unit"":""mg"",""route"":""oral""}]","{""eGFR"": 68}",2026-05-25T10:40:00
+RX028,<EXAMPLE_PATIENT_28>,"[{""drug_code"":""FLUOROQUINOLONE"",""drug_name"":""氟喹诺酮"",""dose"":500,""unit"":""mg"",""route"":""oral""},{""drug_code"":""METAL_CATIONS"",""drug_name"":""氢氧化铝"",""dose"":200,""unit"":""mg"",""route"":""oral""}]","{""eGFR"": 72}",2026-05-25T10:45:00
+RX029,<EXAMPLE_PATIENT_29>,"[{""drug_code"":""ACEI"",""drug_name"":""卡托普利"",""dose"":25,""unit"":""mg"",""route"":""oral""},{""drug_code"":""ARB"",""drug_name"":""氯沙坦"",""dose"":50,""unit"":""mg"",""route"":""oral""}]","{""eGFR"": 80}",2026-05-25T10:50:00
+RX030,<EXAMPLE_PATIENT_30>,"[{""drug_code"":""METHOTREXATE"",""drug_name"":""甲氨蝶呤"",""dose"":7.5,""unit"":""mg"",""route"":""oral""}]","{""ALT"": 18}",2026-05-25T10:55:00
+RX031,<EXAMPLE_PATIENT_31>,"[{""drug_code"":""DIGOXIN"",""drug_name"":""地高辛"",""dose"":0.5,""unit"":""mg"",""route"":""oral""}]","{""eGFR"": 88}",2026-05-25T11:00:00
+RX032,<EXAMPLE_PATIENT_32>,"[{""drug_code"":""AMIODARONE"",""drug_name"":""胺碘酮"",""dose"":200,""unit"":""mg"",""route"":""oral""},{""drug_code"":""QT_PROLONGING"",""drug_name"":""多潘立酮"",""dose"":10,""unit"":""mg"",""route"":""oral""}]","{""eGFR"": 70}",2026-05-25T11:05:00
+RX033,<EXAMPLE_PATIENT_33>,"[{""drug_code"":""METFORMIN"",""drug_name"":""二甲双胍"",""dose"":850,""unit"":""mg"",""route"":""oral""}]","{""eGFR"": 35}",2026-05-25T11:10:00
+RX034,<EXAMPLE_PATIENT_34>,"[{""drug_code"":""SIMVASTATIN"",""drug_name"":""辛伐他汀"",""dose"":80,""unit"":""mg"",""route"":""oral""}]","{""eGFR"": 92}",2026-05-25T11:15:00
+RX035,<EXAMPLE_PATIENT_35>,"[{""drug_code"":""LITHIUM"",""drug_name"":""碳酸锂"",""dose"":600,""unit"":""mg"",""route"":""oral""}]","{""eGFR"": 48}",2026-05-25T11:20:00
+RX036,<EXAMPLE_PATIENT_36>,"[{""drug_code"":""ATORVASTATIN"",""drug_name"":""阿托伐他汀"",""dose"":40,""unit"":""mg"",""route"":""oral""}]","{""eGFR"": 85}",2026-05-25T11:25:00
+RX037,<EXAMPLE_PATIENT_37>,"[{""drug_code"":""PENICILLIN"",""drug_name"":""青霉素"",""dose"":4000000,""unit"":""U"",""route"":""iv""}]","{""eGFR"": 25}",2026-05-25T11:30:00
+RX038,<EXAMPLE_PATIENT_38>,"[{""drug_code"":""VANCOMYCIN"",""drug_name"":""万古霉素"",""dose"":1000,""unit"":""mg"",""route"":""iv""}]","{""eGFR"": 18}",2026-05-25T11:35:00
+RX039,<EXAMPLE_PATIENT_39>,"[{""drug_code"":""AMINOGLYCOSIDE"",""drug_name"":""庆大霉素"",""dose"":120,""unit"":""mg"",""route"":""im""}]","{""eGFR"": 42}",2026-05-25T11:40:00
+RX040,<EXAMPLE_PATIENT_40>,"[{""drug_code"":""CONTRAST_DYE"",""drug_name"":""碘造影剂"",""dose"":100,""unit"":""mL"",""route"":""iv""}]","{""eGFR"": 28}",2026-05-25T11:45:00
+RX041,<EXAMPLE_PATIENT_41>,"[{""drug_code"":""WARFARIN"",""drug_name"":""华法林"",""dose"":2.5,""unit"":""mg"",""route"":""oral""}]","{""eGFR"": 78}",2026-05-25T11:50:00
+RX042,<EXAMPLE_PATIENT_42>,"[{""drug_code"":""ASPIRIN"",""drug_name"":""阿司匹林"",""dose"":100,""unit"":""mg"",""route"":""oral""}]","{""eGFR"": 95}",2026-05-25T11:55:00
+RX043,<EXAMPLE_PATIENT_43>,"[{""drug_code"":""METFORMIN"",""drug_name"":""二甲双胍"",""dose"":500,""unit"":""mg"",""route"":""oral""}]","{""eGFR"": 102}",2026-05-25T12:00:00
+RX044,<EXAMPLE_PATIENT_44>,"[{""drug_code"":""AMIODARONE"",""drug_name"":""胺碘酮"",""dose"":400,""unit"":""mg"",""route"":""oral""}]","{""eGFR"": 75}",2026-05-25T12:05:00
+RX045,<EXAMPLE_PATIENT_45>,"[{""drug_code"":""CIPROFLOXACIN"",""drug_name"":""环丙沙星"",""dose"":750,""unit"":""mg"",""route"":""oral""}]","{""eGFR"": 68}",2026-05-25T12:10:00
+RX046,<EXAMPLE_PATIENT_46>,"[{""drug_code"":""METHOTREXATE"",""drug_name"":""甲氨蝶呤"",""dose"":15,""unit"":""mg"",""route"":""oral""}]","{""ALT"": 180, ""AST"": 150}",2026-05-25T12:15:00
+RX047,<EXAMPLE_PATIENT_47>,"[{""drug_code"":""LITHIUM"",""drug_name"":""碳酸锂"",""dose"":450,""unit"":""mg"",""route"":""oral""},{""drug_code"":""NSAID"",""drug_name"":""萘普生"",""dose"":500,""unit"":""mg"",""route"":""oral""}]","{""eGFR"": 52}",2026-05-25T12:20:00
+RX048,<EXAMPLE_PATIENT_48>,"[{""drug_code"":""VALPROIC_ACID"",""drug_name"":""丙戊酸"",""dose"":600,""unit"":""mg"",""route"":""oral""}]","{""ALT"": 130}",2026-05-25T12:25:00
+RX049,<EXAMPLE_PATIENT_49>,"[{""drug_code"":""STATIN"",""drug_name"":""阿托伐他汀"",""dose"":60,""unit"":""mg"",""route"":""oral""}]","{""ALT"": 42}",2026-05-25T12:30:00
+RX050,<EXAMPLE_PATIENT_50>,"[{""drug_code"":""ACETAMINOPHEN"",""drug_name"":""对乙酰氨基酚"",""dose"":500,""unit"":""mg"",""route"":""oral""}]","{""eGFR"": 88}",2026-05-25T12:35:00
